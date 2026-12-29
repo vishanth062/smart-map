@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proposed city centres</title>
+  <link rel="stylesheet" href="./node_modules/leaflet/dist/leaflet.css">
+  <style>body{font:16px system-ui;margin:0}header{padding:12px 20px}h1{font-size:20px;margin:0 0 4px}p{margin:0}#map{height:80vh;min-height:400px}</style>
+</head>
+<body>
+  <header><h1>Proposed city centres and 3 km boxes</h1><p>Choose a marker to see its centre. Map tiles require internet access.</p></header>
+  <div id="map"></div>
+  <script src="./node_modules/leaflet/dist/leaflet.js"></script>
+  <script>
+    const cities = [['Mangaluru',12.870,74.843],['Udupi',13.341,74.742],['Mysuru',12.305,76.655],['Bengaluru',12.975,77.606]];
+    const map = L.map('map');
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>'}).addTo(map);
+    const all = [];
+    for (const [name,lat,lon] of cities) {
+      const dLat = 1500 / 111320, dLon = 1500 / (111320 * Math.cos(lat * Math.PI / 180));
+      const box = [[lat-dLat,lon-dLon],[lat+dLat,lon+dLon]];
+      L.rectangle(box,{color:'#194e91',weight:2,fillOpacity:0.1}).addTo(map).bindPopup(`${name}: approximately 3 × 3 km`);
+      L.marker([lat,lon]).addTo(map).bindPopup(`<strong>${name}</strong><br>${lat.toFixed(3)}° N, ${lon.toFixed(3)}° E`);
+      all.push(...box);
+    }
+    map.fitBounds(all,{padding:[25,25]});
+  </script>
+</body>
+</html>
