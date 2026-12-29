@@ -1,0 +1,7 @@
+# Agent working guide
+
+Read AGENTS.md for repository rules, product constraints, testing and contribution guidance. Read README.md for current behavior and setup, prd.md for product requirements, and DESGIN.md for the separate design reference. Consult docs/data-sources.md, docs/shaded-routes-method.md, docs/tree-freshness.md and docs/city-expansion.md for relevant GIS work.
+
+Commands: npm ci; npm run dev; npm run typecheck; npm run lint; npm test; npm run build. Run npm run setup:hooks to install the versioned pre-commit hook; every commit must pass typecheck and lint. Python 3 is required for tests; optional data preparation dependencies are in requirements-data.txt.
+
+Skills: use relevant available environment skills when a task calls for them; no external skill is required for routine development. Keep calculations separate from rendering, preserve attribution and data-gap notices, and follow the product constraints in AGENTS.md.

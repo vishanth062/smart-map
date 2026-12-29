@@ -1,0 +1,30 @@
+coast records 5
+SH100 ways 19 components 3 longest_km 52.5
+LONG SH100 total_crossings 0 distance_sample_km [14.2, 17.6, 21.1, 23.5, 26.2]
+LONG SH100 total_crossings 0 distance_sample_km [36.8, 36.5, 33.9, 29.9, 26.0]
+LONG SH100 total_crossings 3 distance_sample_km [37.8, 48.6, 59.0, 70.2, 81.0]
+SH101 ways 37 components 6 longest_km 31.13
+LONG SH101 total_crossings 1 distance_sample_km [21.1, 20.0, 17.8, 14.6, 12.4]
+LONG SH101 total_crossings 6 distance_sample_km [31.8, 25.6, 19.3, 18.3, 23.1]
+SH113 ways 10 components 1 longest_km 32.71
+LONG SH113 total_crossings 3 distance_sample_km [44.6, 49.6, 55.9, 62.8, 69.8]
+SH114 ways 6 components 1 longest_km 16.1
+LONG SH114 total_crossings 2 distance_sample_km [77.1, 77.0, 77.3, 79.5, 80.0]
+SH118 ways 6 components 1 longest_km 19.62
+LONG SH118 total_crossings 2 distance_sample_km [47.2, 47.4, 45.3, 42.6, 42.6]
+SH37 ways 48 components 17 longest_km 30.27
+LONG SH37 total_crossings 4 distance_sample_km [47.3, 45.1, 44.1, 42.0, 39.3]
+LONG SH37 total_crossings 3 distance_sample_km [60.4, 61.2, 60.4, 60.3, 62.2]
+LONG SH37 total_crossings 3 distance_sample_km [81.1, 76.9, 70.7, 66.1, 62.5]
+SH55 ways 4 components 2 longest_km 3.66
+SH59 ways 2 components 2 longest_km 1.28
+SH64 ways 10 components 1 longest_km 22.33
+LONG SH64 total_crossings 2 distance_sample_km [24.3, 25.0, 25.8, 26.8, 28.2]
+SH67 ways 43 components 10 longest_km 20.83
+LONG SH67 total_crossings 3 distance_sample_km [11.0, 9.4, 8.7, 9.3, 6.2]
+SH70 ways 12 components 4 longest_km 22.26
+LONG SH70 total_crossings 2 distance_sample_km [46.3, 41.6, 37.1, 33.8, 30.7]
+SH85 ways 13 components 6 longest_km 40.05
+LONG SH85 total_crossings 2 distance_sample_km [81.9, 76.3, 70.0, 62.7, 54.4]
+SH88 ways 2 components 1 longest_km 4.13
+WINDOWS 57 MAX 4 NEAR_COAST_MAX 3
