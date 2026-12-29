@@ -1,0 +1,8 @@
+affine
+numpy
+osmium
+Pillow
+pyarrow
+pyproj
+rasterio
+shapely
